@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArtSphere Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  
+
+  <div class="sidebar">
+
+    <h2>ArtSphere</h2>
+
+    <button class="tab-btn" data-tab="dashboard">Dashboard</button>
+    <button class="tab-btn" data-tab="notes">Notes</button>
+    <button class="tab-btn" data-tab="tasks">Tasks</button>
+    <button class="tab-btn" data-tab="gallery">Gallery</button>
+    <button class="tab-btn" data-tab="contact">Contact</button>
+
+  </div>
+
+  
+
+  <div class="main">
+
+    
+
+    <section id="dashboard" class="tab-content active">
+
+      <h1>Welcome Student </h1>
+
+      <div class="clock-box">
+        <h2 id="clock"></h2>
+      </div>
+
+      <div class="quote-box">
+        <p id="quote"></p>
+      </div>
+
+      <div class="cards">
+
+        <div class="card">
+          <h3>HTML</h3>
+          <p>Structure of websites</p>
+        </div>
+
+        <div class="card">
+          <h3>CSS</h3>
+          <p>Design and styling</p>
+        </div>
+
+        <div class="card">
+          <h3>JavaScript</h3>
+          <p>Website functionality</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    
+
+    <section id="notes" class="tab-content">
+
+      <h1>Notes Manager</h1>
+
+      <input type="text" id="noteInput" placeholder="Write a note">
+
+      <button id="addNoteBtn">Add Note</button>
+
+      <ul id="notesList"></ul>
+
+    </section>
+
+    
+
+    <section id="tasks" class="tab-content">
+
+      <h1>Task Planner</h1>
+
+      <input type="text" id="taskInput" placeholder="Enter task">
+
+      <button id="addTaskBtn">Add Task</button>
+
+      <ul id="taskList"></ul>
+
+    </section>
+
+    
+
+    <section id="gallery" class="tab-content">
+
+      <h1>Art Gallery</h1>
+
+      <div class="gallery-container" id="galleryContainer">
+
+      </div>
+
+    </section>
+
+   
+
+    <section id="contact" class="tab-content">
+
+      <h1>Contact Form</h1>
+
+      <form id="contactForm">
+
+        <input type="text" id="name" placeholder="Your Name">
+
+        <input type="email" id="email" placeholder="Your Email">
+
+        <textarea id="messageBox" placeholder="Message"></textarea>
+
+        <button type="submit">Submit</button>
+
+      </form>
+
+      <p id="formMessage"></p>
+
+    </section>
+
+    
+
+    <footer>
+
+      <h2>Thank You For Visiting </h2>
+
+      <button id="topBtn">Back To Top</button>
+
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
